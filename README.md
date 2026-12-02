@@ -1,6 +1,9 @@
 # Aproximação e erros
 - Atividade_Aproximação.ipynb consiste em um algoritmo que faz aproximações e truncamentos. Além disso, é feito o cálculo de erro absoluto, erro relativo e erro percentual. Esses erros são aplicados no cálculo de vazão e pressão, são feitos gráficos com a evolução dos erros e é feita uma explicação do por quê de pequenas variações geométricas poderem alterar intensamente o escoamento em um nanocatéter
 
+# Relação entre estabilidade numérica, passo de tempo e ocorrência de overflow
+- Estabilidade_Overflow.ipynb apresenta um experimento que envolve o movimento de fluidos entre duas placas paralelas. O experimento é feito para valores com float32 e float64. Os valores com float64 conseguiram chegar em um teto mais alto que o float32, logo, os valores com float32 acabam dando overflow mais rápido que o float64. Na célula seguinte, temos uma tabela mostrando os diferentes valores obtidos. A próxima célula serve para podermos identificar o passo em que ocorre overflow, permitindo que percebamos que o overflow ocorre mais rápido com float32 que com float64. Além disso, fala também se está estável no passo em questão, permitindo assim que descubramos que instabilidade é diferente de overflow, uma vez que houveram resultados que estavam instáveis, mesmo não tendo tido overflow.
+
 # Gauss - Seidel
 - Gauss_Seidel.ipynb consiste em um algoritmo capaz de fazer a solução de Gauss de forma iterativa. É possível se alterar o sistema que será resolvido pelo Gauss seidel. O resto do código serve para montar tabelas mostrando os valores das variáveis e um mostrando o erro.
 - gauss_seidel.pdf consiste em um pdf contendo a resolução de alguns exercícios que envolvem o uso do Método de Gauss-Seidel
