@@ -12,6 +12,7 @@
 - Os resultados serão guardados em https://www.mathcha.io/editor/qzzeztQ2IQnTm3KqB9sKQY1E8CmmwjLF646G2g
 
 # Gauss - Seidel
+- Animação eliminação Gauss Seidel.ipynb contém uma animação que permite observar como ocorre a eliminação de Gauss no espaço e as mudanças feitas na matriz
 - Gauss_Seidel.ipynb consiste em um algoritmo capaz de fazer a solução de Gauss de forma iterativa. É possível se alterar o sistema que será resolvido pelo Gauss seidel. O resto do código serve para montar tabelas mostrando os valores das variáveis e um mostrando o erro.
 - gauss_seidel.pdf consiste em um pdf contendo a resolução de alguns exercícios que envolvem o uso do Método de Gauss-Seidel
 
